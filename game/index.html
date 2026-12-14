@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Tactics — hold the Ember Gate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Emberfall Tactics</h1>
+  <p class="sub">Five defenders. Six Ashen raiders. One bridge.</p>
+  <p id="round">Round 1 — your move</p>
+</header>
+<div id="strip" aria-label="Turn order by speed"></div>
+<main>
+  <div id="board-wrap">
+    <canvas id="board" width="704" height="512"></canvas>
+    <div id="banner"></div>
+  </div>
+  <aside>
+    <section id="card"></section>
+    <section id="forecast"></section>
+    <div class="buttons">
+      <button id="end-turn" type="button">End turn (E)</button>
+      <button id="wait" type="button" disabled>Wait</button>
+      <button id="restart" type="button">Restart</button>
+      <button id="sound" type="button">Sound: on</button>
+    </div>
+    <section id="legend">
+      <h3>Terrain</h3>
+      <p>🌲 Forest +20% evade · ⛰ Hill: archers +1 range<br>
+      🏰 Fort +2 DEF, heals 4 · 🌉 Bridge: the only crossing</p>
+      <p class="hint">Tab cycles defenders · Esc deselects · E ends turn.
+      The raiders hunt your priest — guard Brother Ansel.</p>
+    </section>
+    <section id="log" aria-label="Battle log"></section>
+  </aside>
+</main>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
